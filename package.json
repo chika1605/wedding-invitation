@@ -1,0 +1,11 @@
+{
+  "name": "wedding-invitation",
+  "private": true,
+  "description": "Свадебное приглашение с формой RSVP и сохранением в guests.json",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

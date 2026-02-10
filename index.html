@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <!-- SEO Meta Tags -->
+  <title>Алина & Дмитрий — Свадебное приглашение</title>
+  <meta name="description"
+    content="Мы рады пригласить вас на нашу свадьбу. Присоединяйтесь к нам в этот особенный день.">
+  <meta name="keywords" content="свадьба, приглашение, wedding invitation">
+  <meta name="author" content="Алина & Дмитрий">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Алина & Дмитрий — Свадьба">
+  <meta property="og:description" content="Мы рады пригласить вас на нашу свадьбу">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero-bg.png">
+
+  <!-- Favicon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>">
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Fonts: Cormorant Garamond + Nunito Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Nunito+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <noscript>
+    <p style="padding: 2rem; text-align: center;">Включите JavaScript для просмотра приглашения.</p>
+  </noscript>
+  <div class="wrapper">
+    <main class="container" data-wedding-container>
+
+      <!-- Hero Section (fallback, если JS не загрузился) -->
+      <section class="hero" id="hero" data-section="hero">
+        <div class="container">
+          <div class="hero__block">
+            <p class="hero__label">Приглашаем на свадьбу</p>
+            <h1 class="hero__names">Алина & Дмитрий</h1>
+            <p class="hero__date">15 августа 2026</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Invitation Section -->
+      <section class="invitation" id="invitation" data-section="invitation">
+        <!-- Content rendered by JS -->
+      </section>
+
+      <!-- Calendar Section -->
+      <section class="calendar" id="calendar" data-section="calendar">
+        <!-- Content rendered by JS -->
+      </section>
+
+      <!-- Countdown Section -->
+      <section class="countdown-section" id="countdown" data-section="countdown">
+        <!-- Content rendered by JS -->
+      </section>
+
+      <!-- Photo Stack Section -->
+      <section class="photo-stack" id="photo-stack" data-section="photo-stack">
+        <!-- Content rendered by JS -->
+      </section>
+
+      <!-- Gallery Section -->
+      <section class="gallery" id="gallery" data-section="gallery">
+        <!-- Content rendered by JS -->
+      </section>
+
+      <!-- Location Section -->
+      <section class="location" id="location" data-section="location">
+        <!-- Content rendered by JS -->
+      </section>
+
+      <!-- Timeline Section -->
+      <section class="timeline" id="timeline" data-section="timeline">
+        <!-- Content rendered by JS -->
+      </section>
+
+      <!-- Dresscode Section -->
+      <section class="dresscode" id="dresscode" data-section="dresscode">
+        <!-- Content rendered by JS -->
+      </section>
+
+      <!-- RSVP Section -->
+      <section class="rsvp" id="rsvp" data-section="rsvp">
+        <!-- Content rendered by JS -->
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer" id="footer" data-section="footer">
+        <!-- Content rendered by JS -->
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- Scripts: конфиг встроен, чтобы страница работала и при открытии с диска -->
+  <script>
+    const WEDDING_CONFIG = {
+      names: 'Алина & Дмитрий',
+      namesShort: 'Алина и Дмитрий',
+      weddingDate: '15 августа 2026',
+      weddingTime: '15:00',
+      weddingDateTimeISO: '2026-08-15T15:00:00',
+      invitationText: 'Дорогие друзья и родные!\n\nМы рады пригласить вас на наш самый важный день — день нашей свадьбы.\n\nБудем счастливы разделить с вами радость этого праздника.',
+      heroBackgroundImage: 'images/hero-bg.png',
+      photoStackImages: ['images/couple-1.png', 'images/couple-3.png', 'images/couple-1 (1).png'],
+      galleryImages: ['images/gallery-1.png', 'images/gallery-2.png'],
+      location: {
+        name: 'Ресторан «Сады»',
+        address: 'ул. Цветочная, 12, Москва',
+        coordinates: '43.241949,76.948465',
+        mapLink: 'https://maps.google.com/?q=43.241949,76.948465',
+        mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2243.0!2d37.6!3d55.75!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTXCsDQ1JzAwLjAiTiAzN8KwMzYnMDAuMCJF!5e0!3m2!1sru!2sru!4v1234567890'
+      },
+      timeline: [
+        { time: '15:00', description: 'Церемония' },
+        { time: '16:30', description: 'Фуршет' },
+        { time: '18:00', description: 'Банкет' },
+        { time: '22:00', description: 'Торт и танцы' }
+      ],
+      dresscode: 'Мы будем рады, если вы поддержите палитру: нежные и пастельные тона. Мужчинам — костюм или рубашка; дамам — платье или элегантный образ.',
+      rsvpTitle: 'Подтвердите, пожалуйста, участие',
+      rsvpNote: 'Ответьте до 1 августа 2026 года.',
+      rsvpSubmitLabel: 'Отправить ответ',
+      rsvpFormAction: '#',
+      rsvpFormMethod: 'get'
+    };
+  </script>
+  <script src="js/renderer.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+
+</html>
